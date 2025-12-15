@@ -70,7 +70,7 @@ go version go1.22.5 linux/amd64
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/<your-username>/test-backend.git
+git clone https://github.com/meetgori-techanek/test-backend.git
 cd test-backend
 ```
 
